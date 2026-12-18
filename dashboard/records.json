@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-17T14:01:29.317879Z",
+  "fetched_at": "2026-12-18T13:40:59.705640Z",
   "source": "Johnson County TX \u2013 PublicSearch",
   "date_range": {
-    "from": "12/03/2026",
-    "to": "12/17/2026"
+    "from": "12/04/2026",
+    "to": "12/18/2026"
   },
   "total": 4,
   "with_address": 4,
@@ -11,7 +11,7 @@
     {
       "doc_num": "2026-DEMO-0005",
       "doc_type": "MeLCc",
-      "filed": "2026-12-07",
+      "filed": "2026-12-08",
       "cat": "lien",
       "cat_label": "Mechanics Lien Contract",
       "owner": "BROWN PATRICIA",
@@ -37,7 +37,7 @@
     {
       "doc_num": "2026-DEMO-0006",
       "doc_type": "Prt",
-      "filed": "2026-12-08",
+      "filed": "2026-12-09",
       "cat": "probate",
       "cat_label": "Probate",
       "owner": "ESTATE OF DAVIS JAMES",
@@ -63,7 +63,7 @@
     {
       "doc_num": "2026-DEMO-0007",
       "doc_type": "StTLe",
-      "filed": "2026-12-09",
+      "filed": "2026-12-10",
       "cat": "lien",
       "cat_label": "State Tax Lien",
       "owner": "STATE OF TEXAS",
@@ -89,7 +89,7 @@
     {
       "doc_num": "2026-DEMO-0009",
       "doc_type": "HoLe",
-      "filed": "2026-12-11",
+      "filed": "2026-12-12",
       "cat": "lien",
       "cat_label": "Hospital Lien",
       "owner": "TEXAS HEALTH",
